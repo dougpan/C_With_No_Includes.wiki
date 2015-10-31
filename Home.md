@@ -1,5 +1,5 @@
 Welcome to the C_With_No_Includes wiki!
-
+<code>
 unsigned int write(int, const char *, unsigned int);
 void print(const char *);
 
@@ -14,4 +14,4 @@ int main(void) {
     }
     return 0;
 }
-
+</code>
